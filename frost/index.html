@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FROST · Sneakers e streetwear</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Michroma&family=Syncopate:wght@400;700&family=Unbounded:wght@600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#inicio" aria-label="FROST, início">FROST</a>
+  <div class="menu-wrap">
+    <button class="menu-btn" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav class="menu" aria-label="Principal">
+      <a href="#inicio" class="on">Início</a>
+      <a href="#parede">A Parede</a>
+      <a href="#looks">Monte o look</a>
+      <a href="#loja">A loja</a>
+    </nav>
+  </div>
+  <div class="acoes">
+    <button class="ico" id="abreBusca" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <button class="ico" aria-label="Favoritos"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+    <button class="ico carrinho-btn" id="abreCarrinho" aria-label="Carrinho"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 8H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="qtd" id="qtdCarrinho">0</span></button>
+    <button class="ico menu-cel" id="menuCel" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuGaveta"><span></span><span></span></button>
+  </div>
+  <nav class="menu-gaveta" id="menuGaveta" aria-label="Menu" hidden>
+    <a href="#inicio">Início</a>
+    <a href="#parede">A Parede</a>
+    <a href="#looks">Monte o look</a>
+    <a href="#loja">A loja</a>
+  </nav>
+</header>
+
+<!-- HERO: vitrine de banners vivos (troca sozinha, faixas correndo, partículas) -->
+<section class="vitrine" id="inicio" aria-roledescription="carrossel" aria-label="Destaques">
+  <div class="vt-trilho" id="vtTrilho">
+
+    <!-- 1. lançamento -->
+    <article class="vt-slide s-drop" aria-label="Lançamento Air Jordan 1 High OG">
+      <div class="vt-brilho"></div><div class="vt-neve" data-neve="34"></div>
+      <p class="vt-marca" aria-hidden="true">FROST</p>
+      <div class="vt-fitas" aria-hidden="true">
+        <div class="vt-fita f-a"><div class="vt-fita-in"><span>Drop 01</span><span>FROST</span><span>Drop 01</span><span>FROST</span><span>Drop 01</span><span>FROST</span><span>Drop 01</span><span>FROST</span><span>Drop 01</span><span>FROST</span><span>Drop 01</span><span>FROST</span></div></div>
+      </div>
+      <div class="vt-in">
+        <div class="vt-texto">
+          <h1 class="vt-titulo"><span>Air Jordan 1</span><span class="gelo">High OG</span></h1>
+          <p class="vt-desc">Um clássico que nunca sai de cena.</p>
+          <div class="vt-ofertas">
+            <div class="vt-oferta"><small>No cartão</small><b>10x R$ 139,99</b><em>sem juros</em></div>
+            <div class="vt-oferta destaque"><span class="selo-of">Melhor preço</span><small>No Pix</small><b>R$ 1.329,99</b><em>5% off · de R$ 1.399,99</em><i class="reflexo"></i></div>
+          </div>
+          <a class="vt-cta" href="#parede">Ver o produto <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="vt-palco">
+          <div class="vt-aro"></div>
+          <img class="vt-par" src="assets/parede/aj1.webp" alt="Air Jordan 1 High OG vermelho, branco e preto">
+          <div class="vt-sombra"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2. essenciais (roupas) -->
+    <article class="vt-slide s-jordan" aria-label="Essenciais streetwear">
+      <div class="vt-brilho"></div><div class="vt-neve" data-neve="22"></div>
+      <div class="vt-fitas" aria-hidden="true">
+        <div class="vt-fita f-a"><div class="vt-fita-in"><span>Streetwear</span><span>FROST</span><span>Streetwear</span><span>FROST</span><span>Streetwear</span><span>FROST</span><span>Streetwear</span><span>FROST</span><span>Streetwear</span><span>FROST</span><span>Streetwear</span><span>FROST</span></div></div>
+      </div>
+      <div class="vt-in">
+        <div class="vt-texto">
+          <h2 class="vt-titulo"><span class="gelo">Streetwear</span></h2>
+          <p class="vt-desc">O essencial para construir seu estilo.</p>
+          <a class="vt-cta" href="#loja">Explorar coleção <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="vt-leque fotos" data-leque>
+          <figure><img src="assets/loja/gorro-vermelho-a.webp" alt=""><figcaption>Touca · R$ 119,90</figcaption></figure>
+          <figure><img src="assets/loja/camiseta-preta-a.webp" alt=""><figcaption>Camiseta · R$ 189,90</figcaption></figure>
+          <figure><img src="assets/loja/moletom-cinza-a.webp" alt=""><figcaption>Moletom · R$ 389,90</figcaption></figure>
+          <figure><img src="assets/loja/bone-preto-a.webp" alt=""><figcaption>Boné · R$ 149,90</figcaption></figure>
+          <figure><img src="assets/loja/moletom-ziper-a.webp" alt=""><figcaption>Moletom zíper · R$ 419,90</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. monte o look (claro) -->
+    <article class="vt-slide s-look" aria-label="Monte o look">
+      <div class="vt-brilho"></div>
+      <div class="vt-fitas" aria-hidden="true">
+        <div class="vt-fita f-a"><div class="vt-fita-in"><span>Looks</span><span>FROST</span><span>Looks</span><span>FROST</span><span>Looks</span><span>FROST</span><span>Looks</span><span>FROST</span><span>Looks</span><span>FROST</span><span>Looks</span><span>FROST</span></div></div>
+      </div>
+      <div class="vt-in">
+        <div class="vt-texto">
+          <h2 class="vt-titulo"><span>Seu look.</span><span class="verm">Suas regras.</span></h2>
+          <p class="vt-desc">Combine as peças e monte seu visual.</p>
+          <a class="vt-cta escuro" href="#looks">Montar meu look <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="vt-desfile" aria-label="Os 10 looks da loja"><div class="vt-desfile-in" id="vtDesfile"></div></div>
+      </div>
+    </article>
+
+    <!-- 4. a parede: mesma linguagem dos outros banners (faixas, texto à esquerda, botão branco) -->
+    <article class="vt-slide s-parede" aria-label="A Parede">
+      <img class="vt-fundo-foto" src="assets/parede-hero2.webp" alt="Cinco pares na prateleira iluminada por LED quente">
+      <i class="vt-feixe"></i>
+      <div class="vt-neve quente" data-neve="26"></div>
+      <div class="vt-fitas" aria-hidden="true">
+        <div class="vt-fita f-a"><div class="vt-fita-in"><span>Showroom</span><span>FROST</span><span>Showroom</span><span>FROST</span><span>Showroom</span><span>FROST</span><span>Showroom</span><span>FROST</span><span>Showroom</span><span>FROST</span><span>Showroom</span><span>FROST</span></div></div>
+      </div>
+      <div class="vt-in topo">
+        <div class="vt-texto">
+          <h2 class="vt-titulo"><span>A Parede.</span></h2>
+          <p class="vt-desc">Seus clássicos. Em destaque.</p>
+          <a class="vt-cta" href="#parede">Explorar modelos <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <button class="vt-seta ant" id="vtAnt" aria-label="Banner anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="vt-seta prox" id="vtProx" aria-label="Próximo banner"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="vt-pontos" id="vtPontos"></div>
+</section>
+
+<!-- A PAREDE: parede branca, prateleiras flutuantes, LED quente embaixo de cada par -->
+<section class="parede" id="parede">
+  <div class="parede-topo">
+    <h2>A Parede</h2>
+    <p class="sub">Dez pares. Uma luz para cada um.</p>
+  </div>
+  <div class="sala" id="sala">
+    <div class="muro" id="muro"></div>
+    <div class="sala-veu" id="salaVeu" hidden></div>
+  </div>
+</section>
+
+<!-- MONTE O LOOK -->
+<section class="looks" id="looks">
+  <div class="looks-grade">
+    <div class="looks-esq">
+      <header class="looks-topo">
+        <h2>Monte o look.</h2>
+        <p class="sub">Dez looks montados na loja. Toque em um para ver cada peça.</p>
+      </header>
+      <div class="look-rotulo" id="lookRotulo"><small></small><b></b></div>
+      <button class="look-fecha" id="lookFecha" aria-label="Fechar look"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="pista" id="pista"></div>
+      <button class="seta-look ant" id="lookAnt" aria-label="Look anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="seta-look prox" id="lookProx" aria-label="Próximo look"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <p class="pista-dica" id="pistaDica">Clique em um look para abrir</p>
+    </div>
+    <aside class="neste" id="neste" aria-live="polite"></aside>
+  </div>
+</section>
+
+<!-- A LOJA: todas as peças, filtros, busca, foto que troca no mouse -->
+<section class="loja" id="loja">
+  <header class="loja-topo">
+    <div><h2>Todos os produtos</h2></div>
+    <label class="loja-busca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="lojaBusca" type="search" placeholder="Buscar peça, cor, modelo…" autocomplete="off"></label>
+  </header>
+  <div class="loja-barra">
+    <div class="chips" id="chips"></div>
+    <div class="loja-dir"><span id="lojaConta"></span>
+      <label class="ordem"><span>Ordenar</span><select id="lojaOrdem"><option value="rel">Relevância</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+    </div>
+  </div>
+  <div class="grade" id="grade"></div>
+  <p class="loja-vazio" id="lojaVazio" hidden>Nenhuma peça encontrada. Tente outra palavra.</p>
+</section>
+
+<!-- espiada rápida (vidro fosco) -->
+<div class="qv-fundo" id="qvFundo" hidden></div>
+<div class="qv" id="qv" role="dialog" aria-modal="true" aria-label="Detalhes da peça" aria-hidden="true">
+  <button class="ico qv-fecha" id="qvFecha" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="qv-galeria">
+    <div class="qv-foto" id="qvFoto"><img id="qvImg" alt=""></div>
+    <div class="qv-mini" id="qvMini"></div>
+  </div>
+  <div class="qv-info">
+    <h3 id="qvNome"></h3>
+    <p class="preco"><b id="qvPreco"></b> <small id="qvParc"></small></p>
+    <div class="rot"><span>Tamanho</span><span class="pn-escolha" id="qvEscolha">Escolha um</span></div>
+    <div class="tamanhos" id="qvTam"></div>
+    <p class="aviso" id="qvAviso" hidden>Escolha um tamanho</p>
+    <button class="comprar" id="qvComprar">Adicionar ao carrinho</button>
+    <ul class="pn-info"><li>Frete grátis acima de R$ 299</li><li>Troca grátis em 30 dias</li><li>Passe o mouse na foto para ver de perto</li></ul>
+  </div>
+</div>
+<div class="aviso-car" id="avisoCar" role="status"><span></span><button id="avisoVer">Ver carrinho</button></div>
+
+
+
+<footer class="rodape">
+  <span class="logo">FROST</span>
+  <p>Site de demonstração · produtos e preços ilustrativos</p>
+</footer>
+
+
+<!-- PAINEL DO PAR (vidro fosco) -->
+<aside class="painel" id="painel" aria-label="Detalhes do par" aria-hidden="true">
+  <div class="pn-topo"><span id="pnConta">01 / 10</span><button class="ico" id="fechaPainel" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="pn-corpo" id="pnCorpo">
+    <h3 id="pnNome"></h3>
+    <p class="pn-cor" id="pnCor"></p>
+    <p class="preco"><b id="pnPreco"></b> <small id="pnParc"></small></p>
+    <div class="rot"><span>Tamanho (BR)</span><span class="pn-escolha" id="pnEscolha">Escolha um</span></div>
+    <div class="tamanhos" id="pnTam"></div>
+    <p class="aviso" id="pnAviso" hidden>Escolha um tamanho</p>
+    <button class="comprar" id="pnComprar">Adicionar ao carrinho</button>
+    <ul class="pn-info"><li>Original, com nota fiscal</li><li>Frete grátis acima de R$ 299</li><li>Troca grátis em 30 dias</li></ul>
+  </div>
+  <div class="pn-nav"><button id="pnAnt" aria-label="Par anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button id="pnProx" aria-label="Próximo par"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</aside>
+
+<!-- CARRINHO -->
+<div class="fundo-carrinho" id="fundoCarrinho" hidden></div>
+<aside class="carrinho" id="carrinho" aria-label="Carrinho" aria-hidden="true">
+  <div class="car-topo"><h2>Seu carrinho</h2><button class="ico" id="fechaCarrinho" aria-label="Fechar">✕</button></div>
+  <div class="car-itens" id="carItens"><p class="vazio">Seu carrinho está vazio.</p></div>
+  <div class="car-pe">
+    <div class="total"><span>Total</span><b id="carTotal">R$ 0,00</b></div>
+    <button class="comprar">Finalizar compra</button>
+    <p class="mini">Pagamento por Pix ou cartão · demonstração</p>
+  </div>
+</aside>
+
+<script src="main.js"></script>
+</body>
+</html>

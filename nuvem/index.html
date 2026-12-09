@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2416e" id="corTema">
+<title>Nuvem — Gelato &amp; Shakes</title>
+<meta name="description" content="Milkshakes batidos na hora, gelato artesanal e sorvete montado do seu jeito.">
+<link rel="preload" href="assets/fonts/fraunces-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/fachada.webp" as="image" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f2416e'/%3E%3Cpath d='M18 38a9 9 0 0 1 3-17 12 12 0 0 1 23 2 8 8 0 0 1 1 15z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#topo" class="marca" aria-label="Nuvem, início"><svg class="nuvemzinha" viewBox="0 0 32 22" aria-hidden="true"><path d="M8 20a7 7 0 0 1-1-13.9A9 9 0 0 1 24.4 5 6.5 6.5 0 0 1 25 20z"/></svg>nuvem</a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#cardapio" data-modo="shakes">Milkshakes</a><a href="#cardapio" data-modo="gelatos">Casquinhas</a><a href="#monte">Monte o seu</a><a href="#loja">A loja</a>
+  </nav>
+  <div class="nav-acoes">
+    <a class="nav-app" href="#app">Pedir no app</a>
+    <button class="nav-btn sacola" id="abreSacola" aria-label="Abrir sacola">
+      <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <b id="contaSacola">0</b>
+    </button>
+    <button class="nav-btn so-cel" id="abreMenu" aria-label="Abrir menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</header>
+<div class="menu-cel" id="menuCel" hidden>
+  <a href="#cardapio" data-modo="shakes">Milkshakes</a><a href="#cardapio" data-modo="gelatos">Casquinhas</a><a href="#monte">Monte o seu</a><a href="#loja">Conheça a loja</a><a href="#app">Pedir no app</a>
+</div>
+
+<main id="topo">
+
+<!-- 01 · A LOJA (apresentação + promoções) -->
+<section class="inicio" id="inicio" aria-label="Nuvem Gelato e Shakes">
+  <div class="camada-pecas" id="inPecas" aria-hidden="true"></div>
+  <div class="in-txt">
+    <span class="sobre"><b>01</b><i></i><span>Gelato &amp; shakes · Piracicaba</span></span>
+    <h1 class="titulo">Gelato de verdade, <em>feito todo dia.</em></h1>
+    <p class="desc">Sabores com fruta de verdade, shakes batidos na hora e casquinha assada no balcão. Passa aqui ou monte o seu e peça.</p>
+    <div class="in-ctas">
+      <a class="btn btn-rosa" href="#monte">Monte o seu sorvete</a>
+      <a class="btn btn-linha" href="#cardapio" data-modo="shakes">Ver cardápio</a>
+    </div>
+    <div class="in-status" id="inStatus"><i></i><b>Aberto agora</b><small id="inSub">· até 22h</small><span>Rua do Exemplo, 456 · Centro</span></div>
+  </div>
+  <div class="in-visual">
+    <div class="arco"><img src="assets/img/fachada.webp" alt="Fachada da gelateria Nuvem com porta em arco e toldo listrado" width="1100" height="1365" fetchpriority="high"></div>
+    <a class="cartao-mes" href="#cardapio" data-modo="gelatos" data-sabor="1">
+      <img src="assets/img/g-pistache.webp" alt="" width="80" height="198">
+      <span><small>Sabor do mês</small><b>Pistache Siciliano</b><em>R$ 16,90 · Pedir →</em></span>
+    </a>
+    <a class="selo" href="#cardapio" data-modo="shakes" aria-label="Terça do shake: segundo shake com 50% de desconto">
+      <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ">TERÇA DO SHAKE · TERÇA DO SHAKE · TERÇA DO SHAKE ·</textPath></text></svg>
+      <span><b>50%</b><small>no 2º shake</small></span>
+    </a>
+  </div>
+  <div class="in-faixa"><div class="faixa-trilho"><div class="faixa-g"><span>Morango silvestre</span><span>Pistache siciliano</span><span>Cacau 70%</span><span>Doce de leite</span><span>Limão siciliano</span><span>Mirtilo &amp; amora</span></div></div></div>
+</section>
+
+<!-- 02 · CARDÁPIO: milkshakes e casquinhas na mesma seção -->
+<section class="cardapio modo-shakes" id="cardapio" aria-label="Cardápio">
+
+<!-- MILKSHAKES -->
+<div class="modo shakes ativo" id="shakes" data-modo="shakes" aria-roledescription="carrossel" aria-label="Milkshakes">
+  <div class="sh-luz" aria-hidden="true"></div>
+  <div class="sh-palavra palavra-fundo" id="shPalavra" aria-hidden="true"></div>
+  <div class="camada-pecas" id="shPecas" aria-hidden="true"></div>
+  <div class="sh-palco" id="shPalco"></div>
+  <div class="sh-info">
+    <span class="sobre"><b id="shNum">01</b><i></i><span id="shSobre"></span></span>
+    <h2 class="titulo"><span id="shT1"></span> <em id="shT2"></em></h2>
+    <p class="desc" id="shDesc"></p>
+    <div class="compra"><strong id="shPreco"></strong><button class="btn btn-solido" id="pnAbre">Pedir agora</button></div>
+  </div>
+</div>
+
+<!-- CASQUINHAS -->
+<div class="modo gelatos" id="gelatos" data-modo="gelatos" aria-label="Casquinhas">
+  <div class="ge-luz" aria-hidden="true"></div>
+  <div class="ge-palavra palavra-fundo" id="gePalavra" aria-hidden="true"></div>
+  <div class="camada-pecas" id="gePecas" aria-hidden="true"></div>
+  <div class="ge-palco" id="gePalco"></div>
+  <div class="ge-info">
+    <span class="sobre"><b>Casquinha</b><i></i><span>Feita em pequenos lotes</span></span>
+    <h2 class="titulo"><span id="geT1"></span> <em id="geT2"></em></h2>
+    <p class="desc" id="geDesc"></p>
+    <div class="compra"><strong id="gePreco"></strong><button class="btn btn-contorno" id="geAdd">Pedir casquinha</button></div>
+  </div>
+</div>
+
+<!-- DOCK: troca de cardápio + sabores, tudo num lugar só -->
+<div class="dock" id="dock">
+  <button class="dock-seta" data-dir="-1" aria-label="Sabor anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+  <div class="dock-modo" role="tablist" aria-label="Cardápio">
+    <button class="dm" role="tab" aria-selected="true" data-modo="shakes" aria-label="Milkshakes" title="Milkshakes"><img src="assets/img/shake-morango.webp" alt="" loading="lazy"></button>
+    <button class="dm" role="tab" aria-selected="false" data-modo="gelatos" aria-label="Casquinhas" title="Casquinhas"><img src="assets/img/g-cereja.webp" alt="" loading="lazy"></button>
+  </div>
+  <i class="dock-div" aria-hidden="true"></i>
+  <div class="dock-sab">
+    <div class="ds-grupo ativo" data-modo="shakes" id="dsShakes" role="tablist" aria-label="Sabores de milkshake"></div>
+    <div class="ds-grupo" data-modo="gelatos" id="dsGelatos" role="tablist" aria-label="Sabores de casquinha"></div>
+  </div>
+  <button class="dock-seta" data-dir="1" aria-label="Próximo sabor"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+
+<aside class="painel" id="shPainel" aria-label="Faça do seu jeito" aria-hidden="true">
+  <div class="pn-cab"><b>Faça do seu jeito</b><button class="pn-x" id="pnFecha" aria-label="Fechar">×</button></div>
+  <div class="pn-prod"><img id="pnImg" alt=""><span><b id="pnNome"></b><small>Milkshake batido na hora</small></span></div>
+  <div class="pn-grupo"><span>Tamanho</span>
+    <div class="seg-p" role="radiogroup" aria-label="Tamanho">
+      <button role="radio" aria-checked="true" data-tam="0">300 ml</button><button role="radio" aria-checked="false" data-tam="1">500 ml</button>
+    </div>
+  </div>
+  <div class="pn-grupo"><span>Extras</span><div class="pn-extras" id="pnExtras"></div></div>
+  <div class="pn-pe">
+    <div class="qtd"><button data-q="-1" aria-label="Menos">−</button><span id="pnQtd">1</span><button data-q="1" aria-label="Mais">+</button></div>
+    <button class="btn btn-solido" id="pnAdd">Adicionar <b id="pnTotal"></b></button>
+  </div>
+</aside>
+</section>
+
+<!-- 03 · MONTE O SEU -->
+<section class="monte" id="monte" aria-label="Monte seu sorvete">
+  <div class="mo-palavra" id="moPalavra" aria-hidden="true">do seu jeito</div>
+  <div class="mo-cab">
+    <div>
+      <span class="sobre"><b>03</b><i></i><span>Monte o seu</span></span>
+      <h2 class="titulo">Do seu jeito, <em>bola por bola.</em></h2>
+    </div>
+    <div class="mo-regra">
+      <p class="mo-lead">Escolha casquinha, milkshake ou pote, defina o tamanho e toque nos sabores para ver encher.</p>
+      <div class="mo-selos"><span class="mo-selo"><b id="moPrecoBola">R$ 8,00</b> por bola</span><span class="mo-selo">casquinha, potes ou milkshake</span></div>
+    </div>
+  </div>
+  <div class="mo-grade">
+    <div class="mo-lista">
+      <div class="sab-grade" id="moSabores"></div>
+      <div class="mo-mais">
+        <a class="btn-mais" href="sabores.html" data-troca="#f2416e" id="verMais"><span class="bm-bolas" aria-hidden="true"><img src="assets/img/b-manga.webp" alt=""><img src="assets/img/b-menta.webp" alt=""><img src="assets/img/b-avela.webp" alt=""></span>Ver mais sabores <small id="moMaisN">+8</small><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <p>Peça para retirar no balcão ou receba em casa.</p>
+      </div>
+    </div>
+    <aside class="mo-card" id="moCard" aria-label="Seu sorvete">
+      <div class="mc-topo"><p class="mc-tit">Seu sorvete</p><span class="mc-n" id="moN">0 bolas</span><button class="mc-fecha" id="moFecha" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="mc-sel" id="moSel"><div class="sel-tipos" id="selTipos" role="group" aria-label="Casquinha, milkshake ou pote"></div><div class="sel-tam" id="selTam"></div></div>
+      <div class="mo-palco" id="moPalco" aria-live="polite">
+        <div class="mo-flutua tras" id="moFlutuaT" aria-hidden="true"></div>
+        <div class="mo-pilha" id="moPilha"></div>
+        <div class="mo-flutua frente" id="moFlutuaF" aria-hidden="true"></div>
+        <span class="mo-sombra"></span>
+        <span class="mo-extra" id="moExtra" hidden></span>
+        <div class="mo-medidor" id="moMedidor" aria-label="Quantas bolas cabem"><span class="md-txt"></span><div class="md-tubo"></div></div>
+        <p class="mo-vazio" id="moVazio">Toque em um sabor<br><em>para começar</em></p>
+      </div>
+      <ul class="mc-bolas" id="moLista"></ul>
+      <div class="mc-cob"><p id="mcCaldaTit">Calda <small>escolha uma</small></p>
+        <div class="rolo" id="rCalda"><button class="rolo-seta esq" type="button" aria-label="Ver anteriores"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button><div class="mc-chips" id="opCalda"></div><button class="rolo-seta dir" type="button" aria-label="Ver mais"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+        <p id="mcCobTit" class="mc-sub">Coberturas <small>opcional</small></p>
+        <div class="rolo" id="rCob"><button class="rolo-seta esq" type="button" aria-label="Ver anteriores"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button><div class="mc-chips" id="opCob"></div><button class="rolo-seta dir" type="button" aria-label="Ver mais"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="seg-e" role="radiogroup" aria-label="Retirada ou entrega" id="moEntrega">
+        <button role="radio" data-modo="retirada" aria-checked="false"><svg viewBox="0 0 24 24"><path d="M4 10h16l-1.5-5h-13zM5 10v9h14v-9M10 19v-5h4v5"/></svg>Retirar na loja</button>
+        <button role="radio" data-modo="entrega" aria-checked="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7M7.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Delivery</button>
+      </div>
+      <div class="mc-total"><span>Total</span><strong id="moTotal">R$ 0,00</strong></div>
+      <button class="btn btn-escuro btn-largo" id="moAdd" disabled>Adicionar à sacola</button>
+    </aside>
+  </div>
+  <button class="mo-barra" id="moBarra" type="button"><span class="mb-bolas" id="mbBolas"><i></i></span><span class="mb-txt" id="mbTxt"><b>Seu sorvete</b> · R$ 8,00 a bola</span><span class="mb-ver">Ver</span></button>
+  <div class="mo-veu" id="moVeu"></div>
+</section>
+
+<!-- 04 · CONHEÇA A NUVEM -->
+<section class="loja" id="loja" aria-label="Conheça a Nuvem">
+  <div class="loja-foto"><picture><source media="(max-width:700px)" srcset="assets/img/loja-cel.webp"><img src="assets/img/loja.webp" alt="Interior da gelateria com balcão de gelatos e mesas" loading="lazy" width="1800" height="1005"></picture></div>
+  <div class="loja-txt">
+    <span class="sobre"><b>04</b><i></i><span>Conheça a Nuvem</span></span>
+    <h2 class="titulo">Feito para <em>transformar momentos.</em></h2>
+    <p class="desc">Um balcão com os sabores do dia, mesinhas para sentar sem pressa e casquinha saindo do forno.</p>
+    <ul class="dif">
+      <li><b>Fruta de verdade</b><span>Nada de essência nos sabores de fruta.</span></li>
+      <li><b>Feito na casa</b><span>Gelato batido em pequenos lotes.</span></li>
+      <li><b>Casquinha crocante</b><span>Assada no balcão, sempre quentinha.</span></li>
+    </ul>
+    <div class="loja-status" id="lojaStatus"><i></i><span>Aberto agora</span><small id="lojaSub"></small></div>
+    <p class="loja-end">Rua do Exemplo, 456 · Centro · Piracicaba</p>
+    <div class="loja-btns"><a class="btn btn-escuro" href="https://maps.google.com/?q=Piracicaba+SP" target="_blank" rel="noopener">Como chegar</a><a class="btn btn-linha" id="waLoja" href="#" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+</section>
+
+<!-- 05 · APP -->
+<section class="app" id="app" aria-label="Peça pelo aplicativo">
+  <div class="app-txt">
+    <span class="sobre"><b>05</b><i></i><span>Peça pelo aplicativo</span></span>
+    <h2 class="titulo">Seu próximo favorito <em>está a um toque.</em></h2>
+    <p class="desc">Peça seu shake, acompanhe a entrega e junte pontos a cada pedido no app da Nuvem.</p>
+    <div class="app-btns">
+      <a class="loja-app" href="#" aria-label="Baixar na App Store"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span><small>Baixar na</small>App Store</span></a>
+      <a class="loja-app" href="#" aria-label="Disponível no Google Play"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span><small>Disponível no</small>Google Play</span></a>
+    </div>
+    <a class="app-wa" id="waApp" href="#" target="_blank" rel="noopener">Ou peça agora pelo WhatsApp →</a>
+  </div>
+  <div class="nphone" id="nPhone" aria-hidden="true">
+    <div class="nphone__stage">
+      <div class="nphone__pv">
+        <div class="nscreen">
+          <div class="nscreen__top"><span class="nscreen__logo"><svg viewBox="0 0 32 22"><path d="M8 20a7 7 0 0 1-1-13.9A9 9 0 0 1 24.4 5 6.5 6.5 0 0 1 25 20z"/></svg></span><span class="nscreen__marca">nuvem</span><span class="nscreen__bag"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7zM9 8a3 3 0 0 1 6 0"/></svg></span></div>
+          <p class="nscreen__oi">Olá! O que vai ser hoje?</p>
+          <div class="nscreen__hero"><img src="assets/img/shake-morango.webp" alt=""><b>Morango<br><em>Silvestre</em></b><span>Milkshake da semana</span></div>
+          <div class="nscreen__linha"><img src="assets/img/g-pistache.webp" alt=""><span>Pistache Siciliano<small>Casquinha · R$ 16,90</small></span><i>+</i></div>
+          <div class="nscreen__linha"><img src="assets/img/shake-chocolate.webp" alt=""><span>Chocolate Brownie<small>Milkshake · R$ 19,90</small></span><i>+</i></div>
+          <div class="nscreen__cta">Finalizar pedido</div>
+        </div>
+      </div>
+      <img class="nphone__still" src="assets/img/iphone.webp" alt="" width="753" height="1074">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rod-marca" aria-hidden="true">nuvem</div>
+  <div class="rod-cols">
+    <div><b>Cardápio</b><a href="#cardapio" data-modo="shakes">Milkshakes</a><a href="#cardapio" data-modo="gelatos">Casquinhas</a><a href="#monte">Monte o seu</a></div>
+    <div><b>Horário</b><span>Todos os dias</span><span>13h às 22h</span></div>
+    <div><b>Contato</b><a id="waRod" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="#">Instagram</a></div>
+  </div>
+  <small>© 2026 Nuvem Gelato &amp; Shakes · Piracicaba</small>
+</footer>
+
+<div class="veu" id="veu" hidden></div>
+<aside class="gaveta" id="gaveta" aria-label="Sua sacola" aria-hidden="true">
+  <div class="gv-topo"><h3>Sua sacola</h3><button class="fechar" id="fechaSacola" aria-label="Fechar sacola"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="gv-lista" id="gvLista"></div>
+  <form class="gv-form" id="gvForm">
+    <div class="seg" role="radiogroup" aria-label="Entrega ou retirada"><label><input type="radio" name="modo" value="entrega" checked><span>Entrega</span></label><label><input type="radio" name="modo" value="retirada"><span>Retirada</span></label></div>
+    <input name="nome" placeholder="Seu nome" required autocomplete="name">
+    <input name="end" id="gvEnd" placeholder="Endereço com número e bairro" autocomplete="street-address">
+    <select name="pag" aria-label="Pagamento"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select>
+    <div class="gv-res"><span>Subtotal</span><b id="gvSub">R$ 0,00</b><span>Entrega</span><b id="gvFrete">R$ 5,00</b><span class="tot">Total</span><b class="tot" id="gvTot">R$ 0,00</b></div>
+    <button class="btn btn-escuro btn-largo" type="submit" id="gvEnviar">Enviar pedido no WhatsApp</button>
+  </form>
+</aside>
+<div class="aviso" id="aviso" role="status"></div>
+
+<script src="js/sabores.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

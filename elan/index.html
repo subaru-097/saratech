@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ÉLAN · atelier de beleza — Piracicaba</title>
+<meta name="description" content="Coloração autoral, tratamento sob diagnóstico e acabamento impecável. ÉLAN, atelier de beleza em Piracicaba.">
+<meta name="theme-color" content="#EBCB9C">
+<link rel="preload" href="assets/fonts/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/m-loiro.webp" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23261B16%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-family=%27Georgia,serif%27 font-size=%2738%27 fill=%27%23F5EFE7%27 text-anchor=%27middle%27%3E%C3%89%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#topo" class="logo" aria-label="ÉLAN, início">ÉLAN<small>atelier de beleza</small></a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#catalogo">Serviços</a>
+    <a href="#atelier">O atelier</a>
+    <a href="#resultado">Resultados</a>
+    <a href="#diagnostico">Diagnóstico</a>
+  </nav>
+  <a href="#agendar" class="btn btn-nav">Agendar</a>
+  <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<div class="gaveta" id="gaveta" aria-hidden="true">
+  <a href="#catalogo">Serviços</a><a href="#atelier">O atelier</a><a href="#resultado">Resultados</a><a href="#diagnostico">Diagnóstico</a><a href="#agendar">Agendar</a>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="topo" data-look="0">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <canvas class="tecido" id="tecido" aria-hidden="true"></canvas>
+  <canvas class="veu" id="veu" aria-hidden="true"></canvas>
+  <div class="palavras" aria-hidden="true">
+    <span class="palavra is-on">Loiro</span>
+    <span class="palavra">Caramelo</span>
+    <span class="palavra">Cobre</span>
+    <span class="palavra">Brilho</span>
+  </div>
+  <div class="modelos" aria-hidden="true">
+    <div class="mod is-on" style="--m:url(../assets/img/m-loiro.webp)"><img src="assets/img/m-loiro.webp" alt="" width="1000" height="1000"><i class="reflexo"></i></div>
+    <div class="mod" style="--m:url(../assets/img/m-caramelo.webp)"><img src="assets/img/m-caramelo.webp" alt="" width="1000" height="1000" loading="lazy"><i class="reflexo"></i></div>
+    <div class="mod" style="--m:url(../assets/img/m-cobre.webp)"><img src="assets/img/m-cobre.webp" alt="" width="1000" height="1000" loading="lazy"><i class="reflexo"></i></div>
+    <div class="mod" style="--m:url(../assets/img/m-brilho.webp)"><img src="assets/img/m-brilho.webp" alt="" width="1000" height="1000" loading="lazy"><i class="reflexo"></i></div>
+  </div>
+
+  <div class="hero-txt">
+    <h1 class="hero-titulo"><span id="hTit">Loiro <em>manteiga</em></span></h1>
+  </div>
+
+  <div class="vidro" role="tablist" aria-label="Escolha um resultado">
+    <p class="vidro-tit">Resultados do atelier</p>
+    <button role="tab" class="look is-on" aria-selected="true" data-i="0"><img src="assets/img/t-loiro.webp" alt="" width="160" height="160"><span>Loiro manteiga</span><b class="look-prog"><b></b></b></button>
+    <button role="tab" class="look" aria-selected="false" data-i="1"><img src="assets/img/t-caramelo.webp" alt="" width="160" height="160"><span>Morena iluminada</span><b class="look-prog"><b></b></b></button>
+    <button role="tab" class="look" aria-selected="false" data-i="2"><img src="assets/img/t-cobre.webp" alt="" width="160" height="160"><span>Ruivo acobreado</span><b class="look-prog"><b></b></b></button>
+    <button role="tab" class="look" aria-selected="false" data-i="3"><img src="assets/img/t-brilho.webp" alt="" width="160" height="160"><span>Brilho espelhado</span><b class="look-prog"><b></b></b></button>
+  </div>
+
+  <div class="setas">
+    <button class="seta" data-d="-1" aria-label="Resultado anterior"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <button class="seta" data-d="1" aria-label="Próximo resultado"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- CATÁLOGO -->
+<section class="cat" id="catalogo">
+  <div class="cat-cab">
+    <h2 class="titulo">Tudo o que<br>fazemos <em>por você</em>.</h2>
+    <div class="cat-dir">
+      <p class="sub">Cortes, cor, tratamentos e finalização. Toque em um serviço para ver como funciona, quanto tempo leva e o valor de partida.</p>
+      <div class="cat-filtros" role="tablist" aria-label="Filtrar serviços">
+        <button class="is-on" data-f="todos">Todos</button><button data-f="corte">Cortes</button><button data-f="cor">Cor</button><button data-f="trat">Tratamentos</button><button data-f="final">Finalização</button>
+      </div>
+    </div>
+  </div>
+  <div class="cat-grade" id="catGrade"></div>
+  <div class="cat-mais"><button class="link-seta" id="catMais">Ver todos os serviços</button></div>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTit" hidden>
+  <div class="modal-fundo" data-fecha></div>
+  <div class="modal-caixa">
+    <button class="modal-x" data-fecha aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <figure class="modal-foto"><img id="mImg" alt=""><span class="modal-tag" id="mTag"></span></figure>
+    <div class="modal-txt">
+      <h3 id="mTit"></h3>
+      <p class="modal-desc" id="mDesc"></p>
+      <ul class="modal-info">
+        <li><span>Tempo</span><b id="mTempo"></b></li>
+        <li><span>Manutenção</span><b id="mManut"></b></li>
+        <li><span>A partir de</span><b id="mPreco"></b></li>
+      </ul>
+      <p class="modal-ideal"><span>Ideal para</span><em id="mIdeal"></em></p>
+      <div class="modal-acoes"><button class="btn btn-cheio" id="mAgendar">Agendar este serviço</button><button class="link-seta" id="mProx">Próximo serviço</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ATELIER -->
+<section class="atelier" id="atelier">
+  <figure class="at-foto">
+    <img src="assets/img/helena.webp" alt="Helena Duarte, colorista e fundadora do ÉLAN, no atelier" width="900" height="1117" loading="lazy">
+  </figure>
+  <div class="at-txt">
+    <h2 class="titulo">Quem cuida<br>de <em>você</em>.</h2>
+    <p class="at-bio">Helena Duarte abriu o ÉLAN para fazer o que sempre faltou nos salões: tempo para ouvir. Cada cliente começa com uma conversa e uma análise do fio. Só depois vem a tesoura, a tinta ou o pó descolorante.</p>
+    <ul class="at-pilares">
+      <li><strong>Uma cliente por vez</strong> na cadeira de coloração.</li>
+      <li><strong>Produtos profissionais</strong> escolhidos para cada tipo de fio.</li>
+      <li><strong>Retorno em 15 dias</strong> para conferir o resultado em casa.</li>
+    </ul>
+    <p class="at-ass">Helena Duarte <span>colorista e fundadora</span></p>
+  </div>
+</section>
+
+<!-- RESULTADO QUE GIRA -->
+<section class="gira" id="resultado">
+  <div class="gira-sticky">
+    <canvas id="giraCv" width="900" height="900" aria-label="Modelo girando para mostrar o loiro de frente, de lado e de costas" role="img"></canvas>
+    <div class="gira-txt">
+      <h2 class="gira-titulo">O resultado<br>que <em>gira</em>.</h2>
+      <ol class="gira-beats">
+        <li class="is-on"><strong>De frente</strong><span>Moldura iluminada no rosto, sem marcação de raiz.</span></li>
+        <li><strong>De perfil</strong><span>Camadas que dão movimento sem perder volume.</span></li>
+        <li><strong>De costas</strong><span>Onde quase ninguém olha, e onde a gente mais capricha.</span></li>
+      </ol>
+    </div>
+    <div class="gira-prog" aria-hidden="true"><b id="giraBar"></b></div>
+  </div>
+</section>
+
+<!-- DIAGNÓSTICO -->
+<section class="diag" id="diagnostico">
+  <div class="diag-esq">
+    <h2 class="titulo">Do que o seu cabelo<br><em>precisa hoje?</em></h2>
+    <p class="sub">Três perguntas rápidas para descobrir se é hora de hidratar, nutrir ou reconstruir. O resultado vai direto para a nossa equipe, se você quiser.</p>
+  </div>
+  <div class="quiz" id="quiz">
+    <div class="q is-on" data-q="0">
+      <p class="q-p">Ao tocar no fio, ele parece…</p>
+      <div class="q-ops">
+        <button data-v="h">Áspero e sem brilho</button>
+        <button data-v="n">Com frizz e pontas secas</button>
+        <button data-v="r">Elástico, quebrando fácil</button>
+      </div>
+    </div>
+    <div class="q" data-q="1">
+      <p class="q-p">O que mais incomoda no espelho?</p>
+      <div class="q-ops">
+        <button data-v="h">Cabelo opaco, "sem vida"</button>
+        <button data-v="n">Volume rebelde e ressecado</button>
+        <button data-v="r">Fios curtos e pontas duplas</button>
+      </div>
+    </div>
+    <div class="q" data-q="2">
+      <p class="q-p">Nos últimos 12 meses você fez…</p>
+      <div class="q-ops">
+        <button data-v="h">Nada de química</button>
+        <button data-v="n">Escova, chapinha e babyliss sempre</button>
+        <button data-v="r">Descoloração ou progressiva</button>
+      </div>
+    </div>
+    <div class="q q-res" data-q="3">
+      <p class="q-sel">O seu cabelo pede</p>
+      <h3 class="q-res-t" id="qResT">Hidratação</h3>
+      <p class="q-res-d" id="qResD"></p>
+      <div class="q-acoes">
+        <a class="btn btn-cheio" id="qZap" href="#" target="_blank" rel="noopener">Enviar para a equipe</a>
+        <button class="link-seta" id="qRefazer">Refazer</button>
+      </div>
+    </div>
+    <div class="q-passos" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- AGENDAR -->
+<section class="agendar" id="agendar">
+  <div class="ag-txt">
+    <h2 class="titulo">Reserve o seu<br><em>horário</em>.</h2>
+    <p class="sub">Agende pelo app do ÉLAN, direto no navegador, ou fale com a nossa equipe no WhatsApp. A confirmação chega em minutos.</p>
+    <div class="ag-botoes">
+      <a class="btn btn-cheio btn-grande" id="agZap" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="ico-zap"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2Zm0 16a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.6.7.7-2.6-.2-.3A7.2 7.2 0 1 1 12 19.2Zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1l-.7.9c-.1.1-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.5c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.8 3.4c1.4.6 2 .6 2.7.5a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.5-.3Z"/></svg>Agendar pelo WhatsApp</a>
+      <a class="btn btn-linha btn-grande" href="#" id="agApp"><svg viewBox="0 0 24 24" class="ico-app"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Acessar o app</a>
+    </div>
+    <div class="ad-mini">
+      <p class="ad-mini-tit">Antes e depois <span>arraste para comparar</span></p>
+      <div class="ad-mini-lista">
+        <figure class="mini" style="--p:50%"><img src="assets/img/ad-loiro-depois.webp" alt="Depois: loiro dourado com ondas" loading="lazy" width="620" height="620"><img class="mini-antes" src="assets/img/ad-loiro-antes.webp" alt="Antes: castanho ressecado" loading="lazy" width="620" height="620"><i class="mini-linha"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do loiro"><figcaption>Loiro manteiga</figcaption></figure>
+        <figure class="mini" style="--p:50%"><img src="assets/img/ad-caramelo-depois.webp" alt="Depois: morena iluminada" loading="lazy" width="620" height="620"><img class="mini-antes" src="assets/img/ad-caramelo-antes.webp" alt="Antes: ruivo desbotado" loading="lazy" width="620" height="620"><i class="mini-linha"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois da morena iluminada"><figcaption>Morena iluminada</figcaption></figure>
+        <figure class="mini" style="--p:50%"><img src="assets/img/ad-brilho-depois.webp" alt="Depois: liso com brilho espelhado" loading="lazy" width="620" height="620"><img class="mini-antes" src="assets/img/ad-brilho-antes.webp" alt="Antes: escuro opaco e armado" loading="lazy" width="620" height="620"><i class="mini-linha"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do brilho"><figcaption>Brilho espelhado</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="nphone" id="nPhone" aria-hidden="true">
+    <div class="nphone__stage">
+      <div class="nphone__pv">
+        <div class="nscreen">
+          <div class="ns-top"><span class="ns-marca">ÉLAN</span><span class="ns-av"><img src="assets/cat/loiro.webp" alt=""></span></div>
+          <p class="ns-oi">Olá, Marina</p>
+          <p class="ns-tit">Agende em<br><em>poucos toques</em></p>
+          <div class="ns-serv"><img src="assets/cat/caramelo.webp" alt=""><span>Morena iluminada<small>4 a 5 h · com Helena</small></span></div>
+          <p class="ns-rot">Dezembro</p>
+          <div class="ns-dias"><span><small>TER</small>9</span><span class="on"><small>QUA</small>10</span><span><small>QUI</small>11</span><span><small>SEX</small>12</span><span><small>SÁB</small>13</span></div>
+          <div class="ns-horas"><span>09:00</span><span class="on">10:30</span><span>14:00</span><span>16:30</span></div>
+          <div class="ns-cta">Confirmar horário</div>
+        </div>
+      </div>
+      <img class="nphone__still" src="assets/img/iphone.webp" alt="" width="753" height="1074">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="rod-logo">ÉLAN</div>
+  <div class="rod-cols">
+    <div><strong>Atelier</strong><span>Piracicaba · SP</span><span>Endereço enviado no agendamento</span></div>
+    <div><strong>Horários</strong><span>Terça a sexta, 9h às 19h</span><span>Sábado, 8h às 16h</span></div>
+    <div><strong>Contato</strong><a href="#agendar">WhatsApp</a><a href="#" aria-label="Instagram">Instagram</a></div>
+  </div>
+  <p class="rod-min">Projeto demonstrativo Garden. Imagens ilustrativas geradas para apresentação.</p>
+</footer>
+
+<a class="zap-flut" href="#agendar" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2Zm0 16a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.6.7.7-2.6-.2-.3A7.2 7.2 0 1 1 12 19.2Zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1l-.7.9c-.1.1-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.5c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.8 3.4c1.4.6 2 .6 2.7.5a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.5-.3Z"/></svg></a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

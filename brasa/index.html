@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120b07">
+<title>BRASA — Hamburgueria artesanal</title>
+<meta name="description" content="Smash na chapa, frango crocante e combos montados do seu jeito. Peça pelo WhatsApp.">
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/smash-duplo.webp" as="image" fetchpriority="high">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV: pílula de vidro -->
+<header class="nav" id="nav">
+  <a href="#topo" class="marca" aria-label="BRASA, início"><img src="assets/img/logo-brasa.webp" alt="BRASA" width="1100" height="660" fetchpriority="high"></a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#cardapio">Cardápio</a>
+    <a href="#combo">Combo</a>
+    <a href="#clube">Clube</a>
+    <a href="#onde">Onde estamos</a>
+  </nav>
+  <div class="nav-acoes">
+    <button class="nav-btn" id="abreBusca" aria-label="Buscar no cardápio">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <span class="so-desk">Buscar</span>
+    </button>
+    <button class="nav-btn sacola" id="abreSacola" aria-label="Abrir sacola">
+      <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <b id="contaSacola">0</b>
+    </button>
+    <button class="nav-btn so-cel" id="abreMenu" aria-label="Abrir menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+<div class="menu-cel" id="menuCel" hidden>
+  <a href="#cardapio">Cardápio</a><a href="#combo">Monte seu combo</a><a href="#anatomia">O lanche por dentro</a><a href="#clube">Clube Brasa</a><a href="#onde">Onde estamos</a>
+</div>
+
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero" id="hero" aria-roledescription="carrossel" aria-label="Lanches da casa">
+
+  <article class="slide tema-a ativo" data-i="0" style="--c:#ff5b1f;--c2:#ffb15a">
+    <div class="fundo"><span class="brasa-glow"></span><span class="fumaca f1"></span><span class="fumaca f2"></span><span class="faiscas"></span></div>
+    <div class="palavra" aria-hidden="true">SMASH</div>
+    <div class="lanche-wrap"><img class="lanche" src="assets/img/smash-duplo.webp" alt="Smash Duplo: dois blends prensados com cheddar" width="733" height="557" fetchpriority="high"></div>
+    <div class="info">
+      <span class="tag">Carne · 2 blends de 90g</span>
+      <h1>Smash Duplo</h1>
+      <p>Prensado na chapa quente. Borda crocante, meio suculento e cheddar derretendo.</p>
+      <div class="linha-preco"><strong>R$ 36,90</strong>
+        <button class="btn btn-fogo" data-add="smash-duplo">Pedir agora</button>
+        <a class="btn btn-ghost" href="#combo" data-combo="smash-duplo">Monte o combo</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="slide tema-b" data-i="1" style="--c:#d8261c;--c2:#ff5a45;--cx:#8f1009">
+    <div class="fundo"><span class="luz"></span></div>
+    <div class="palavra" aria-hidden="true">BACON</div>
+    <div class="lanche-wrap"><img class="lanche" src="assets/img/bacon-duplo.webp" alt="Bacon Duplo com bacon em tiras e cheddar" width="677" height="613" loading="lazy"></div>
+    <div class="info">
+      <span class="tag">Carne · bacon em tiras</span>
+      <h2 class="h1">Bacon Duplo</h2>
+      <p>Dois blends, bacon crocante, cebola roxa e cheddar escorrendo.</p>
+      <div class="linha-preco"><strong>R$ 39,90</strong>
+        <button class="btn btn-claro" data-add="bacon-duplo">Pedir agora</button>
+      </div>
+    </div>
+    <aside class="combo-mini" data-lanche="bacon-duplo" aria-label="Complete o combo">
+      <span class="cm-tit">Complete o combo</span>
+      <div class="cm-row cm-batata">
+        <img src="assets/img/batata-m.webp" alt="" width="408" height="628" loading="lazy">
+        <div class="cm-tam" role="radiogroup" aria-label="Tamanho da batata">
+          <button role="radio" aria-checked="false" data-tam="batata-p">P</button><button role="radio" aria-checked="true" data-tam="batata-m">M</button><button role="radio" aria-checked="false" data-tam="batata-g">G</button>
+        </div>
+      </div>
+      <div class="cm-row cm-bebidas" role="radiogroup" aria-label="Bebida">
+        <button role="radio" aria-checked="true" data-beb="lata-cola"><img src="assets/img/lata-cola.webp" alt="" loading="lazy">Coca-Cola</button>
+        <button role="radio" aria-checked="false" data-beb="lata-azul"><img src="assets/img/lata-azul.webp" alt="" loading="lazy">Pepsi</button>
+        <button role="radio" aria-checked="false" data-beb="lata-guarana"><img src="assets/img/lata-guarana.webp" alt="" loading="lazy">Guaraná</button>
+        <button role="radio" aria-checked="false" data-beb="lata-sprite"><img src="assets/img/lata-sprite.webp" alt="" loading="lazy">Sprite</button>
+      </div>
+      <button class="cm-ok"><span class="so-desk">Pedir combo ·</span><span class="so-cel">Combo</span> <b></b></button>
+    </aside>
+  </article>
+
+  <article class="slide tema-a" data-i="2" style="--c:#f2a51e;--c2:#ffd77a">
+    <div class="fundo"><span class="brasa-glow"></span><span class="fumaca f1"></span><span class="fumaca f2"></span><span class="faiscas"></span></div>
+    <div class="palavra" aria-hidden="true">CROCANTE</div>
+    <div class="lanche-wrap"><img class="lanche" src="assets/img/frango-crocante.webp" alt="Frango Crocante empanado com maionese e tomate" width="716" height="554" loading="lazy"></div>
+    <div class="info">
+      <span class="tag">Frango · empanado na hora</span>
+      <h2 class="h1">Frango Crocante</h2>
+      <p>Crocante por fora. Suculento por dentro.</p>
+      <div class="linha-preco"><strong>R$ 32,90</strong>
+        <button class="btn btn-fogo" data-add="frango-crocante">Pedir agora</button>
+        <a class="btn btn-ghost" href="#combo" data-combo="frango-crocante">Monte o combo</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="slide tema-b" data-i="3" style="--c:#f39a12;--c2:#ffc04d;--cx:#b35a00">
+    <div class="fundo"><span class="luz"></span></div>
+    <div class="palavra" aria-hidden="true">PICANTE</div>
+    <div class="lanche-wrap"><img class="lanche" src="assets/img/frango-picante.webp" alt="Frango Picante com molho apimentado e jalapeño" width="710" height="565" loading="lazy"></div>
+    <div class="info">
+      <span class="tag">Frango · molho da casa</span>
+      <h2 class="h1">Frango Picante</h2>
+      <p>Empanado crocante, molho picante, jalapeño e repolho roxo.</p>
+      <div class="linha-preco"><strong>R$ 33,90</strong>
+        <button class="btn btn-escuro" data-add="frango-picante">Pedir agora</button>
+      </div>
+    </div>
+    <aside class="combo-mini" data-lanche="frango-picante" aria-label="Complete o combo">
+      <span class="cm-tit">Complete o combo</span>
+      <div class="cm-row cm-batata">
+        <img src="assets/img/batata-m.webp" alt="" width="408" height="628" loading="lazy">
+        <div class="cm-tam" role="radiogroup" aria-label="Tamanho da batata">
+          <button role="radio" aria-checked="false" data-tam="batata-p">P</button><button role="radio" aria-checked="true" data-tam="batata-m">M</button><button role="radio" aria-checked="false" data-tam="batata-g">G</button>
+        </div>
+      </div>
+      <div class="cm-row cm-bebidas" role="radiogroup" aria-label="Bebida">
+        <button role="radio" aria-checked="true" data-beb="lata-cola"><img src="assets/img/lata-cola.webp" alt="" loading="lazy">Coca-Cola</button>
+        <button role="radio" aria-checked="false" data-beb="lata-azul"><img src="assets/img/lata-azul.webp" alt="" loading="lazy">Pepsi</button>
+        <button role="radio" aria-checked="false" data-beb="lata-guarana"><img src="assets/img/lata-guarana.webp" alt="" loading="lazy">Guaraná</button>
+        <button role="radio" aria-checked="false" data-beb="lata-sprite"><img src="assets/img/lata-sprite.webp" alt="" loading="lazy">Sprite</button>
+      </div>
+      <button class="cm-ok"><span class="so-desk">Pedir combo ·</span><span class="so-cel">Combo</span> <b></b></button>
+    </aside>
+  </article>
+
+  <div class="hero-ctrl">
+    <button class="seta" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="pontos" role="tablist">
+      <button role="tab" aria-label="Smash Duplo" aria-selected="true"><i></i></button>
+      <button role="tab" aria-label="Bacon Duplo"><i></i></button>
+      <button role="tab" aria-label="Frango Crocante"><i></i></button>
+      <button role="tab" aria-label="Frango Picante"><i></i></button>
+    </div>
+    <button class="seta" data-dir="1" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<!-- FAIXA DE STATUS -->
+<div class="status" aria-live="polite">
+  <div class="status-trilho">
+    <div class="status-grupo">
+      <span class="st-aberto"><i class="st-dot"></i><b id="stTexto">Aberto agora</b></span>
+      <span>Entrega em 30–40 min</span>
+      <span>Frete grátis acima de R$ 60</span>
+      <span>Retirada no balcão</span>
+      <span>Pix · cartão · dinheiro</span>
+    </div>
+  </div>
+</div>
+
+<!-- CARDÁPIO -->
+<section class="cardapio" id="cardapio">
+  <div class="sec-topo">
+    <h2 class="titulo">Cardápio</h2>
+    <p class="sub">Tudo feito na hora. Toque no + para personalizar.</p>
+  </div>
+  <div class="abas" role="tablist" aria-label="Categorias">
+    <button role="tab" aria-selected="true" data-cat="carne">Carne</button>
+    <button role="tab" aria-selected="false" data-cat="frango">Frango &amp; veggie</button>
+    <button role="tab" aria-selected="false" data-cat="acomp">Acompanhamentos</button>
+    <button role="tab" aria-selected="false" data-cat="bebida">Bebidas &amp; shakes</button>
+  </div>
+  <div class="grade" id="grade" role="tabpanel"></div>
+</section>
+
+<!-- MONTE SEU COMBO -->
+<section class="combo" id="combo">
+  <div class="sec-topo claro">
+    <h2 class="titulo">Monte seu combo</h2>
+    <p class="sub">Lanche + batata + bebida sai <b>R$ 5 mais barato</b>.</p>
+  </div>
+
+  <ol class="passos" role="tablist">
+    <li><button role="tab" aria-selected="true" data-passo="0"><b>1</b>Lanche</button></li>
+    <li><button role="tab" aria-selected="false" data-passo="1"><b>2</b>Batata</button></li>
+    <li><button role="tab" aria-selected="false" data-passo="2"><b>3</b>Bebida</button></li>
+  </ol>
+
+  <div class="palco" id="palco">
+    <div class="palco-luz"></div>
+    <svg class="risco" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M150 420c40-180 150-300 230-290 70 10 40 170-30 250-50 60-90 30-60-40 50-120 200-230 300-210 90 20 30 200-20 260-40 50-60 10-20-60 60-110 190-200 290-180 80 16 60 130 10 190"/></svg>
+    <!-- passo 0 -->
+    <div class="etapa ativa" data-etapa="0">
+      <div class="heroi-area">
+        <div class="voo" id="voo" aria-hidden="true"></div>
+        <div class="heroi" id="heroi" aria-live="polite">
+          <div class="heroi-rot"><img id="heroiImg" src="assets/img/smash-duplo.webp" alt="" width="733" height="557"></div>
+          <span class="heroi-sombra"></span>
+          <button class="btn-ingr" id="btnIngr" type="button" aria-label="Ver ingredientes" aria-expanded="false" hidden><svg viewBox="0 0 24 24"><path d="M6 8h12M6 12h12M6 16h12"/></svg></button>
+        </div>
+      </div>
+      <div class="heroi-txt"><h3 id="heroiNome">Escolha seu lanche</h3><p id="heroiPreco">Toque em um lanche abaixo para ver</p></div>
+      <div class="esteira" id="esteira" aria-label="Lanches"></div>
+    </div>
+    <aside class="ingr" id="ingr" aria-label="Ingredientes" aria-hidden="true">
+      <div class="ingr-topo"><div><small>Ingredientes</small><b id="ingrNome"></b></div><button type="button" id="ingrFecha" aria-label="Fechar ingredientes"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <ul id="ingrLista"></ul>
+    </aside>
+    <!-- passo 1 -->
+    <div class="etapa" data-etapa="1">
+      <div class="flutuantes" id="fBatatas"></div>
+    </div>
+    <!-- passo 2 -->
+    <div class="etapa" data-etapa="2">
+      <div class="flutuantes" id="fBebidas"></div>
+    </div>
+  </div>
+
+  <div class="bandeja" id="bandeja">
+    <div class="slots">
+      <span class="slot" data-slot="lanche"><em>Lanche</em></span>
+      <span class="slot" data-slot="batata"><em>Batata</em></span>
+      <span class="slot" data-slot="bebida"><em>Bebida</em></span>
+    </div>
+    <div class="band-total"><small>Combo</small><strong id="comboTotal">R$ 0,00</strong></div>
+    <button class="btn btn-claro" id="comboSel" hidden>Selecionar</button>
+    <button class="btn btn-fogo" id="comboAdd" disabled>Adicionar</button>
+  </div>
+</section>
+
+<!-- ANATOMIA -->
+<section class="anatomia" id="anatomia">
+  <div class="ana-sticky">
+    <div class="ana-txt">
+      <h2 class="titulo">O lanche<br>por dentro</h2>
+      <p class="sub">Role a página e desmonte o Smash, camada por camada.</p>
+    </div>
+    <div class="ana-pilha" id="pilha">
+      <figure data-k="0"><img src="assets/img/c-pao-topo.webp" alt="" loading="lazy" width="569" height="346"><figcaption><b>Pão brioche</b>selado na manteiga</figcaption></figure>
+      <figure data-k="1"><img src="assets/img/c-pao-base.webp" alt="" loading="lazy" width="423" height="234"><figcaption><b>Picles</b>fatiado na casa</figcaption></figure>
+      <figure data-k="2"><img src="assets/img/c-cebola.webp" alt="" loading="lazy" width="509" height="254"><figcaption><b>Cebola</b>caramelizada devagar</figcaption></figure>
+      <figure data-k="3"><img src="assets/img/c-carne-queijo.webp" alt="" loading="lazy" width="604" height="312"><figcaption><b>Blend 90g</b>com cheddar derretido</figcaption></figure>
+      <figure data-k="4"><img src="assets/img/c-cheddar.webp" alt="" loading="lazy" width="599" height="330"><figcaption><b>Cheddar</b>fatia extra</figcaption></figure>
+      <figure data-k="5"><img src="assets/img/c-carne.webp" alt="" loading="lazy" width="613" height="292"><figcaption><b>Blend 90g</b>prensado na chapa</figcaption></figure>
+      <figure data-k="6"><img src="assets/img/c-picles.webp" alt="" loading="lazy" width="556" height="298"><figcaption><b>Base</b>tostada pra segurar o molho</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CLUBE -->
+<section class="clube" id="clube">
+  <div class="clube-txt">
+    <h2 class="titulo">Clube Brasa</h2>
+    <p class="sub">A cada lanche, um carimbo. Completou 10, o próximo é por nossa conta.</p>
+    <ul class="clube-lista">
+      <li>Cadastro pelo WhatsApp, sem app</li>
+      <li>Vale em pedido de entrega e no balcão</li>
+      <li>Aniversariante ganha batata P</li>
+    </ul>
+    <a class="btn btn-fogo" id="clubeBtn" href="#" target="_blank" rel="noopener">Entrar no clube</a>
+  </div>
+  <div class="cartao" id="cartao" aria-label="Exemplo de cartão fidelidade com 7 de 10 carimbos">
+    <div class="cartao-topo"><span>BRASA<i></i></span><small>Cartão fidelidade</small></div>
+    <div class="carimbos"></div>
+    <div class="cartao-pe"><span>7 de 10</span><small>Faltam 3 para o lanche grátis</small></div>
+  </div>
+</section>
+
+<!-- ONDE ESTAMOS -->
+<section class="onde" id="onde">
+  <div class="sec-topo claro">
+    <h2 class="titulo">Onde estamos</h2>
+  </div>
+  <div class="onde-grade">
+    <div class="relogio-card">
+      <div class="rel-status" id="relStatus"><i class="st-dot"></i><span>Aberto agora</span></div>
+      <div class="rel-hora" id="relHora">--:--</div>
+      <p class="rel-sub" id="relSub">Fecha às 23h30</p>
+      <ul class="horarios" id="horarios"></ul>
+    </div>
+    <div class="mapa-card">
+      <div class="mapa" aria-hidden="true"><span class="rua r1"></span><span class="rua r2"></span><span class="rua r3"></span><span class="rua r4"></span><span class="pin"><i></i></span></div>
+      <div class="mapa-info">
+        <strong>Endereço da loja</strong>
+        <p>Rua do Exemplo, 123 · Centro<br>Piracicaba · SP</p>
+        <div class="mapa-btns">
+          <a class="btn btn-claro" href="https://maps.google.com/?q=Piracicaba+SP" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-ghost-claro" id="waOnde" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES (só reais) -->
+<section class="avaliacoes">
+  <div class="av-card">
+    <div class="estrelas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <h2>Avaliações do Google</h2>
+    <p>Aqui entram as avaliações reais da loja, puxadas direto do perfil no Google. Nada inventado.</p>
+    <a class="btn btn-ghost-claro" href="https://www.google.com/maps" target="_blank" rel="noopener">Ver no Google</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <img class="rod-logo" src="assets/img/logo-brasa.webp" alt="BRASA Hamburgueria" width="1100" height="660" loading="lazy">
+  <div class="rod-cols">
+    <div><b>Pedidos</b><a href="#cardapio">Cardápio</a><a href="#combo">Monte seu combo</a><a href="#clube">Clube Brasa</a></div>
+    <div><b>Horário</b><span>Ter a dom · 18h às 23h30</span><span>Segunda fechado</span></div>
+    <div><b>Contato</b><a id="waRod" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="#">Instagram</a></div>
+  </div>
+  <small>© 2026 BRASA Hamburgueria · Piracicaba</small>
+</footer>
+
+<!-- MODAL DE ADICIONAIS -->
+<div class="veu" id="veu" hidden></div>
+<dialog class="folha" id="folha" aria-labelledby="fNome">
+  <button class="fechar" data-fecha aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="folha-img" id="fImgWrap"><img id="fImg" alt=""></div>
+  <div class="folha-corpo">
+    <h3 id="fNome"></h3>
+    <p id="fDesc"></p>
+    <div id="fExtras"></div>
+    <label class="obs"><span>Observação</span><input id="fObs" maxlength="120" placeholder="Ex.: sem cebola, ponto bem passado"></label>
+  </div>
+  <div class="folha-pe">
+    <div class="qtd"><button data-q="-1" aria-label="Menos">−</button><span id="fQtd">1</span><button data-q="1" aria-label="Mais">+</button></div>
+    <button class="btn btn-fogo" id="fAdd">Adicionar <b id="fTotal"></b></button>
+  </div>
+</dialog>
+
+<!-- SACOLA -->
+<aside class="sacola-gaveta" id="gaveta" aria-label="Sua sacola" aria-hidden="true">
+  <div class="sg-topo"><h3>Sua sacola</h3><button class="fechar" data-fecha-sacola aria-label="Fechar sacola"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="sg-lista" id="sgLista"></div>
+  <form class="sg-form" id="sgForm">
+    <div class="seg" role="radiogroup" aria-label="Entrega ou retirada">
+      <label><input type="radio" name="modo" value="entrega" checked><span>Entrega</span></label>
+      <label><input type="radio" name="modo" value="retirada"><span>Retirada</span></label>
+    </div>
+    <input name="nome" placeholder="Seu nome" required autocomplete="name">
+    <input name="end" id="sgEnd" placeholder="Endereço com número e bairro" autocomplete="street-address">
+    <select name="pag" aria-label="Pagamento"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select>
+    <div class="sg-resumo"><span>Subtotal</span><b id="sgSub">R$ 0,00</b><span>Entrega</span><b id="sgFrete">R$ 6,00</b><span class="tot">Total</span><b class="tot" id="sgTot">R$ 0,00</b></div>
+    <button class="btn btn-fogo btn-largo" type="submit" id="sgEnviar">Enviar pedido no WhatsApp</button>
+  </form>
+</aside>
+
+<!-- BUSCA -->
+<div class="busca" id="busca" hidden>
+  <div class="busca-caixa">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="buscaInput" placeholder="Buscar lanche, batata, bebida…" autocomplete="off" aria-label="Buscar">
+    <button data-fecha-busca aria-label="Fechar busca">Esc</button>
+  </div>
+  <div class="busca-res" id="buscaRes"></div>
+</div>
+
+<div class="fogo" id="fogo" aria-hidden="true"><img class="fogo-tras" alt=""><img class="fogo-frente" alt=""></div>
+
+<div class="aviso" id="aviso" role="status"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
